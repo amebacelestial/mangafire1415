@@ -166,5 +166,23 @@
     "versionId": 1
    }
   ]
+ },
+ {
+  "name": "Tachiyomi: Cerise Scan",
+  "pkg": "eu.kanade.tachiyomi.extension.pt.cerisescans",
+  "apk": "tachiyomi-pt.cerisescans-v1.4.55.apk",
+  "lang": "pt-BR",
+  "code": 55,
+  "version": "1.4.55",
+  "nsfw": 1,
+  "sources": [
+   {
+    "name": "Cerise Scan",
+    "lang": "pt-BR",
+    "id": "8488568861898176535",
+    "baseUrl": "https://loverstoon.net",
+    "versionId": 4
+   }
+  ]
  }
 ]
