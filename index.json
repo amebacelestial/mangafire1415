@@ -2,10 +2,10 @@
  {
   "name": "Tachiyomi: MangaFire",
   "pkg": "eu.kanade.tachiyomi.extension.all.mangafire",
-  "apk": "tachiyomi-all.mangafire-v1.4.15.apk",
+  "apk": "tachiyomi-all.mangafire-v1.6.44.apk",
   "lang": "all",
-  "code": 15,
-  "version": "1.4.15",
+  "code": 106044,
+  "version": "1.6.44",
   "nsfw": 1,
   "sources": [
    {
