@@ -134,10 +134,10 @@
  {
   "name": "Tachiyomi: ToonLivre",
   "pkg": "eu.kanade.tachiyomi.extension.pt.toonlivre",
-  "apk": "tachiyomi-pt.toonlivre-v1.4.65.apk",
+  "apk": "tachiyomi-pt.toonlivre-v1.4.66.apk",
   "lang": "pt-BR",
-  "code": 65,
-  "version": "1.4.65",
+  "code": 66,
+  "version": "1.4.66",
   "nsfw": 0,
   "sources": [
    {
